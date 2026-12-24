@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.venv/
+
+# generated files (the saved random forest is too big for GitHub)
+models/*.joblib
+data/processed/
+
+# personal notes and backup
+.backup/
+GPTNotes.md
+notebooks/eda-observations.txt
